@@ -1,0 +1,13 @@
+### Local test (VSCode REST Client or Hoppscotch/Postman)
+POST http://localhost:3000/api/bookings
+Content-Type: application/json
+
+{
+  "customer_name":"محمد",
+  "phone":"+962790000000",
+  "people_count":3,
+  "reservation_date":"2025-08-25",
+  "reservation_time":"22:15",
+  "notes":"قريب من الباب",
+  "source":"bot"
+}
